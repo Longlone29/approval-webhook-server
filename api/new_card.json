@@ -1,0 +1,35 @@
+{
+    "toast": {
+        "type": "info",
+        "content": "卡片交互成功",
+        "i18n": {
+            "zh_cn": "卡片交互成功",
+            "en_us": "card action success"
+        }
+    },
+    "card": {
+        "type": "raw",
+        "data": {
+            "config": {
+                "wide_screen_mode": true,
+                "update_multi": true
+            },
+            "elements": [
+                {
+                    "tag": "div",
+                    "text": {
+                        "content": "${{ content }}",
+                        "tag": "plain_text"
+                    }
+                }
+            ],
+            "header": {
+                "template": "blue",
+                "title": {
+                    "content": "${{ title }}",
+                    "tag": "plain_text"
+                }
+            }
+        }
+    }
+}
